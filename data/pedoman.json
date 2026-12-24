@@ -1,0 +1,48 @@
+{
+  "title": "Prinsip dan Pedoman Sikap HIMSISFO",
+  "intro": "Prinsip ini dibagi menjadi dua bagian, yaitu disiplin pengurus organisasi dan pedoman sikap mahasiswa Sistem Informasi secara umum.",
+  "sections": [
+    {
+      "title": "I. Disiplin Organisasi",
+      "principles": [
+        {"heading":"Jalankan komitmen secara bertanggung jawab","detail":"tanpa mengabaikan kehidupan pribadi, keluarga, pekerjaan, dan pendidikan."},
+        {"heading":"Berpikir kritis dan independen.","detail":"Jangan menerima pendapat, keputusan, maupun instruksi secara membabi buta, baik dari pimpinan organisasi, dosen, maupun pihak akademik lainnya."},
+        {"heading":"Jaga integritas.","detail":"Jangan menyalahgunakan kedudukan, kepercayaan, maupun sumber daya organisasi untuk kepentingan pribadi."}
+      ],
+      "label": "Delapan Pedoman Sikap Pengurus",
+      "guidelines": [
+        "Hormati setiap mahasiswa tanpa membedakan angkatan, kedudukan, maupun latar belakang.",
+        "Jangan membebankan kepentingan pribadi kepada mahasiswa.",
+        "Jangan menjanjikan sesuatu yang tidak sanggup dilaksanakan.",
+        "Akui kesalahan dan bertanggung jawab untuk memperbaikinya.",
+        "Sampaikan kritik berdasarkan fakta dan argumentasi, bukan sentimen pribadi.",
+        "Lindungi kerahasiaan dan privasi mahasiswa.",
+        "Bantu sesama anggota tanpa mengabaikan tanggung jawab sendiri.",
+        "Berani menyampaikan kebenaran dan perbedaan pendapat, termasuk kepada pimpinan organisasi dan pihak akademik."
+      ],
+      "note": "Seluruh prinsip dan pedoman ini berlaku bagi setiap pengurus tanpa pengecualian, termasuk Presiden HIMSISFO."
+    },
+    {
+      "title": "II. Prinsip Mahasiswa",
+      "principles": [
+        {"heading":"Berpikir kritis dan independen.","detail":"Nilailah setiap informasi, pendapat, dan keputusan berdasarkan fakta, nalar, serta bukti, tanpa bergantung pada kedudukan orang yang menyampaikannya."},
+        {"heading":"Menjunjung tinggi integritas akademik.","detail":"Jangan mengorbankan kejujuran demi nilai, kelulusan, pengakuan, maupun keuntungan pribadi."},
+        {"heading":"Bertanggung jawab atas pendidikan sendiri.","detail":"Aktiflah mengembangkan pengetahuan dan kompetensi tanpa sepenuhnya bergantung pada institusi pendidikan, dengan tetap menjaga keseimbangan kehidupan."}
+      ],
+      "label": "Delapan Pedoman Sikap Mahasiswa",
+      "guidelines": [
+        "Jangan takut bertanya, berdiskusi, dan menyampaikan perbedaan pendapat.",
+        "Verifikasi informasi sebelum mempercayai atau menyebarkannya.",
+        "Hormati dosen dan sesama mahasiswa tanpa mengkultuskan individu maupun jabatan.",
+        "Jangan terlibat dalam kecurangan, manipulasi, dan pemalsuan akademik.",
+        "Bagikan pengetahuan dan bantu sesama mahasiswa sesuai kemampuan.",
+        "Hormati privasi, hak, dan kebebasan orang lain.",
+        "Sampaikan kritik secara objektif, konstruktif, dan bertanggung jawab.",
+        "Kembangkan kompetensi secara berkelanjutan, bukan sekadar mengejar nilai dan gelar."
+      ]
+    }
+  ],
+  "culture": ["Kritis dalam berpikir.", "Berintegritas dalam bertindak.", "Mandiri dalam belajar."],
+  "commitment": "Disiplin terhadap komitmen, bukan kepatuhan mutlak terhadap otoritas.",
+  "scope": "Pedoman ini merupakan rancangan budaya organisasi, bukan tuntutan loyalitas, pengorbanan pribadi, atau penyeragaman pemikiran mahasiswa."
+}

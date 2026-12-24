@@ -1,0 +1,196 @@
+media: assets
+content:
+  - name: site
+    label: Identitas situs
+    type: file
+    path: data/site.json
+    fields:
+      - { name: name, label: Nama, type: string }
+      - { name: tagline, label: Slogan, type: string }
+  - name: announcements
+    label: announcements
+    type: file
+    path: data/announcements.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: academic
+    label: academic
+    type: file
+    path: data/academic.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: academic-calendar
+    label: academic-calendar
+    type: file
+    path: data/academic-calendar.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: faq
+    label: faq
+    type: file
+    path: data/faq.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: services
+    label: services
+    type: file
+    path: data/services.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: events
+    label: events
+    type: file
+    path: data/events.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: organization
+    label: Struktur kepengurusan
+    type: file
+    path: data/organization.json
+    fields:
+      - { name: period, label: Periode, type: string, required: true }
+      - { name: source, label: Dasar pengangkatan, type: string, required: true }
+      - name: items
+        label: Susunan organisasi
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Kelompok atau divisi, type: string, required: true }
+          - { name: role, label: Jabatan, type: string, required: true }
+          - { name: name, label: Nama lengkap, type: string, required: true }
+          - { name: nim, label: NIM mahasiswa, type: string, required: false }
+  - name: programs
+    label: programs
+    type: file
+    path: data/programs.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: transparency
+    label: transparency
+    type: file
+    path: data/transparency.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: contacts
+    label: Kontak resmi
+    type: file
+    path: data/contacts.json
+    fields:
+      - { name: email, label: Email resmi, type: string, required: true }
+      - { name: instagram, label: Nama pengguna Instagram tanpa @, type: string, required: true }
+  - name: integrity
+    label: integrity
+    type: file
+    path: data/integrity.json
+    fields:
+      - name: items
+        label: Entri
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - { name: description, label: Keterangan, type: text }
+          - { name: url, label: Tautan, type: string }
+  - name: pedoman
+    label: Pedoman Sikap
+    type: file
+    path: data/pedoman.json
+    fields:
+      - { name: title, label: Judul, type: string }
+      - { name: intro, label: Pengantar, type: text }
+      - name: sections
+        label: Bagian
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Judul, type: string }
+          - name: principles
+            label: Prinsip
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Pokok, type: string }
+              - { name: detail, label: Penjelasan, type: text }
+          - { name: label, label: Judul pedoman, type: string }
+          - { name: guidelines, label: Pedoman, type: text, list: true }
+          - { name: note, label: Catatan, type: text }
+      - { name: culture, label: Landasan budaya, type: string, list: true }
+      - { name: commitment, label: Komitmen, type: text }
+      - { name: scope, label: Cakupan, type: text }
+  - name: forms
+    label: Google Forms
+    type: file
+    path: data/forms.json
+    fields:
+      - { name: aspirasi, label: Tautan aspirasi, type: string }
+      - { name: pengaduan, label: Tautan pengaduan, type: string }
+      - { name: pendampingan, label: Tautan pendampingan, type: string }
+  - name: recruitment
+    label: Rekrutmen dan kaderisasi
+    type: file
+    path: data/recruitment.json
+    fields:
+      - { name: formUrl, label: URL pendaftaran, type: string }
+      - name: steps
+        label: Tahap kaderisasi
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Tahap, type: string, required: true }
+          - { name: detail, label: Penjelasan, type: text, required: true }

@@ -1,0 +1,29 @@
+{
+  "divisions": [
+    {
+      "name": "Administrasi & Media Informasi",
+      "shortName": "AMI",
+      "summary": "Menyampaikan informasi akademik dan kabar HIMSISFO kepada mahasiswa SI."
+    },
+    {
+      "name": "Media & Kreatif",
+      "shortName": "MK",
+      "summary": "Mengelola media sosial serta membuat konten dan materi visual HIMSISFO."
+    },
+    {
+      "name": "Perencanaan & Pengembangan Program",
+      "shortName": "P3",
+      "summary": "Mengembangkan program sesuai kebutuhan mahasiswa SI."
+    },
+    {
+      "name": "Pemberdayaan Anggota & Komunitas",
+      "shortName": "PAK",
+      "summary": "Mendampingi kader dan mengembangkan komunitas belajar mahasiswa SI."
+    },
+    {
+      "name": "Relasi Bisnis dan Kemitraan",
+      "shortName": "RBK",
+      "summary": "Menjalin kolaborasi dengan organisasi lain dan mengembangkan kemitraan untuk HIMSISFO."
+    }
+  ]
+}
