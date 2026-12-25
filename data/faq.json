@@ -1,1 +1,248 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "category": "perkuliahan",
+      "title": "Bagaimana sistem kuliah PJJ Sistem Informasi di UNSIA?",
+      "description": "Perkuliahan menggunakan dua mode. Pada sesi **asinkron**, kamu mengakses materi dan mengerjakan aktivitas di EdLink dalam periode sesi. Pada sesi **sinkron** atau vicon, dosen dan mahasiswa bertemu daring pada waktu yang dijadwalkan. Vicon bisa wajib atau opsional sesuai arahan dosen pengampu. Contohnya, dosen bisa mewajibkan hadir untuk presentasi tugas. [FAQ PMB UNSIA](https://pmb.unsia.ac.id/spmbfront/informasi/45/faq-pmb)"
+    },
+    {
+      "category": "perkuliahan",
+      "title": "Apa bedanya SIAKAD dan EdLink?",
+      "description": "**SIAKAD** dipakai untuk administrasi akademik seperti KRS, KHS, dan tagihan. **EdLink** dipakai untuk membuka kelas, membaca materi, berdiskusi, mengerjakan kuis, serta mengumpulkan tugas dan ujian sesuai instruksi dosen. [Buka SIAKAD](https://akademik.unsia.ac.id/) · [Buka EdLink UNSIA](https://kuliah.unsia.ac.id/)"
+    },
+    {
+      "category": "perkuliahan",
+      "title": "Saya mahasiswa baru. Di mana mengikuti PENSAMAKU?",
+      "description": "Hubungi **admin PMB** atau **agen SGS** yang mendampingi pendaftaranmu untuk mendapatkan jadwal dan petunjuk mengikuti Pengenalan Sistem Akademik UNSIA (PENSAMAKU). [Portal PMB UNSIA](https://pmb.unsia.ac.id/)"
+    },
+    {
+      "category": "perkuliahan",
+      "title": "Apakah saya wajib ikut vicon? Bagaimana kalau berhalangan?",
+      "description": "Dosen pengampu menentukan apakah vicon pada sesi tertentu wajib atau opsional. Cek instruksinya di EdLink, terutama saat ada presentasi tugas atau ujian. Kalau berhalangan hadir pada vicon yang diwajibkan, izin langsung kepada dosen dan tanyakan apakah ada aktivitas pengganti atau ketentuan presensi khusus.",
+      "latest": true
+    },
+    {
+      "category": "perkuliahan",
+      "title": "Materi sesi atau tautan vicon belum muncul. Apa yang perlu saya cek?",
+      "description": "Untuk kegiatan asinkron, ikuti periode sesi di EdLink. **Satu sesi biasanya berlangsung satu minggu.** Materi umumnya diunggah antara Senin dan Rabu dan perlu diakses sampai Minggu malam, sesuai tenggat yang diberikan dosen. Jika materi masih kosong lewat waktu unggah biasanya atau tautan vicon belum tersedia menjelang waktunya, tanyakan ke dosen pengampu dengan menyebut kode kelas dan nomor sesi."
+    },
+    {
+      "category": "perkuliahan",
+      "title": "Bagaimana mencari grup kelas atau kelompok tugas?",
+      "description": "Untuk **grup kelas**, saat ini mahasiswa biasanya mencari tautannya di grup Civitas. Sebutkan nama mata kuliah dan kode kelas saat bertanya. Ke depan, HIMSISFO berencana mengelola grup kelas. Untuk **kelompok tugas**, cek instruksi dosen di EdLink. Ada kelas yang meminta mahasiswa mencari anggota sendiri, dan ada yang sudah menetapkan kelompok melalui EdLink."
+    },
+    {
+      "category": "perkuliahan",
+      "title": "Saya tidak bisa masuk SIAKAD atau EdLink. Ke mana saya harus melapor?",
+      "description": "Jika kamu **mahasiswa baru** dan akun belum dibuat atau belum aktif, hubungi **PMB atau IT Helpdesk** untuk mengecek statusnya. Jika akses dibatasi saat ada **tagihan kuliah yang belum dibayar**, terutama menjelang UTS atau UAS, cek tagihan dan hubungi **Keuangan**. Untuk galat login lainnya, kirim nama layanan, waktu kejadian, dan tangkapan layar galat ke **IT Helpdesk UNSIA**. [Buka SIAKAD](https://akademik.unsia.ac.id/) · [Buka EdLink UNSIA](https://kuliah.unsia.ac.id/)"
+    },
+    {
+      "category": "presensi",
+      "title": "Bagaimana kehadiran kuliah asinkron dihitung?",
+      "description": "Selesaikan aktivitas yang ditetapkan dosen, seperti membuka materi, menonton video, berdiskusi, atau mengerjakan kuis dan tugas. Dosen merekap presensi **secara manual**, biasanya seminggu sekali pada Senin setelah sesi ditutup. Sebagian dosen merekap beberapa sesi sekaligus, bahkan pada akhir semester. Cek jadwal rekap dan aktivitas yang dihitung pada kelasmu."
+    },
+    {
+      "category": "presensi",
+      "title": "Di mana saya bisa mengecek presensi?",
+      "description": "Buka mata kuliahmu di **LMS EdLink** dan cek riwayat kehadirannya. Jika statusnya perlu diperiksa, sampaikan kode kelas dan nomor sesi kepada dosen pengampu. [Buka EdLink UNSIA](https://kuliah.unsia.ac.id/)"
+    },
+    {
+      "category": "presensi",
+      "title": "Saya sudah aktif, tetapi presensi kosong atau tercatat alpa. Apa yang harus saya lakukan?",
+      "description": "Cek dulu apakah presensi sesi tersebut sudah direkap untuk teman satu kode kelas. Jika sudah dan statusmu masih kosong atau alpa, kirim bukti aktivitas ke dosen pengampu. Sertakan nama mata kuliah, kode kelas, nomor sesi, dan waktu aktivitas."
+    },
+    {
+      "category": "presensi",
+      "title": "Video sudah selesai ditonton, tetapi progres EdLink tidak tercatat. Bagaimana?",
+      "description": "Coba buka EdLink melalui peramban web dan cek ulang progres di sesi yang sama. Jika progres tetap kosong atau berbeda dari yang terlihat di aplikasi, simpan tangkapan layar keduanya. Sampaikan bukti ke dosen untuk pengecekan presensi dan ke IT Helpdesk untuk kendala pencatatan."
+    },
+    {
+      "category": "krs",
+      "title": "Bagaimana cara mengisi KRS dan memastikan sudah diajukan?",
+      "description": "Buka SIAKAD pada periode KRS, cek rencana studi dan prasyarat, pilih kelas, lalu simpan. Setelah meninjau jadwal dan jumlah SKS, ajukan KRS. Jika statusnya sudah diajukan, tunggu dosen PA memvalidasi KRS dan cek pembaruannya di **Riwayat KRS**. [Buka SIAKAD](https://akademik.unsia.ac.id/)"
+    },
+    {
+      "category": "krs",
+      "title": "Kelas yang saya pilih penuh. Apa yang harus saya lakukan?",
+      "description": "Cek ketersediaan kelas di SIAKAD secara berkala. Jika ada kelas paralel yang masih tersedia dan bisa masuk ke jadwalmu, pilih kelas itu. Jika semua alternatif yang sesuai jadwal penuh, sampaikan nama mata kuliah dan kode kelas yang sudah dicoba kepada dosen PA."
+    },
+    {
+      "category": "krs",
+      "title": "Dua mata kuliah bentrok. Bagaimana cara mengatasinya?",
+      "description": "Coba susun ulang kombinasi kelas paralel dan periksa jadwalnya sebelum menyimpan KRS. Jika mata kuliahnya wajib dan bentrok tetap terjadi, sampaikan kedua mata kuliah, kode kelas, dan jam bentroknya kepada dosen PA."
+    },
+    {
+      "category": "krs",
+      "title": "Mata kuliah wajib atau hasil konversi tidak muncul. Apa yang perlu saya cek?",
+      "description": "Cocokkan dengan kurikulum dan rencana studimu. Jika kamu mahasiswa konversi, cek daftar mata kuliah yang sudah diakui dan yang masih perlu ditempuh. Untuk mata kuliah semester genap yang belum ditawarkan pada semester ganjil, tanyakan opsi ke dosen PA. Sebutkan jika mata kuliah itu memengaruhi pengambilan TA atau target kelulusan."
+    },
+    {
+      "category": "krs",
+      "title": "Saya sudah klik Simpan KRS, tetapi pilihan kelas hilang. Apa yang harus saya lakukan?",
+      "description": "Refresh halaman SIAKAD dan cek kembali. Kalau pilihan kelas masih kosong, pilih ulang kelasnya, klik **Simpan KRS**, lalu cek apakah pilihan tetap muncul. Jika kembali hilang, simpan tangkapan layar dan waktu kejadian untuk laporan ke IT Helpdesk UNSIA."
+    },
+    {
+      "category": "krs",
+      "title": "KRS sudah valid, tetapi kelas belum tampil di EdLink. Ke mana saya melapor?",
+      "description": "Cek tanggal mulai perkuliahan terlebih dahulu. Sebelum kuliah mulai, kelas bisa belum terlihat di EdLink meski KRS sudah valid. Kelas dibuka bertahap dan biasanya perlu sekitar **1–3 minggu** hingga semuanya tampil. Jika sesi mata kuliahmu sudah berjalan tetapi kelasnya masih belum terlihat, kirim bukti KRS valid dan tampilan EdLink ke IT Helpdesk serta kabari dosen pengampu jika ada aktivitas yang perlu disusulkan."
+    },
+    {
+      "category": "krs",
+      "title": "Saya mahasiswa baru dan belum tahu siapa dosen PA saya. Ke mana saya bisa bertanya?",
+      "description": "Cek informasi pembimbing akademik di SIAKAD. Jika nama dosen PA belum tercantum, tanyakan ke admin PMB melalui kanal resmi. [Portal PMB UNSIA](https://pmb.unsia.ac.id/)"
+    },
+    {
+      "category": "krs",
+      "title": "Bagaimana memilih peminatan Business Intelligence atau E-Business?",
+      "description": "Jika kamu tertarik mengolah data untuk mendukung keputusan, pertimbangkan **Business Intelligence (BI)**. Jika kamu tertarik pada proses bisnis dan perdagangan digital, pertimbangkan **E-Business**. Bandingkan mata kuliah pilihan yang berlaku untuk angkatanmu, lalu bahas pilihan tersebut dengan dosen PA. [Kurikulum PJJ Sistem Informasi UNSIA](https://unsia.ac.id/pjj-sistem-informasi/kurikulum/) · [Profil prodi di SIAKAD](https://akademik.unsia.ac.id/spmbfront/program-studi-detail/detail/57203)"
+    },
+    {
+      "category": "ujian",
+      "title": "Di mana melihat jadwal, soal, dan tenggat UTS atau UAS?",
+      "description": "**UTS biasanya pada sesi 8** dan **UAS pada sesi 16**, dengan waktu pengerjaan masing-masing sekitar **dua minggu**. Umumnya ada dua tugas selain UTS dan UAS. Dosen bisa memberi tugas secara terpisah, menggabungkannya dengan ujian, atau tidak memberi tugas terpisah. Cek kalender akademik dan buka sesi ujian di EdLink untuk melihat soal dan jam penutupan. Mulai lebih awal jika beberapa tugas dan proyek jatuh pada periode ujian yang sama."
+    },
+    {
+      "category": "ujian",
+      "title": "Apakah bentuk ujian sama untuk semua mata kuliah?",
+      "description": "Tugas, UTS, dan UAS di Sistem Informasi sering berbentuk proyek, seperti program, makalah, atau proposal. Banyak yang disertai presentasi video dan ujian esai juga bisa diberikan. Cek instruksi dosen untuk mengetahui format pengumpulan, cara penilaian, dan apakah pengerjaannya individu atau kelompok."
+    },
+    {
+      "category": "ujian",
+      "title": "Upload tugas atau ujian gagal mendekati tenggat. Apa yang harus saya lakukan?",
+      "description": "Periksa format dan ukuran berkas, lalu coba ulang lewat peramban web. Simpan tangkapan layar galat dan waktu percobaan. Jika belum berhasil, segera hubungi dosen pengampu dan laporkan gangguan ke IT Helpdesk. Gunakan kanal pengumpulan pengganti jika dosen menginstruksikannya. Untuk pengumpulan berikutnya, unggah jauh sebelum tenggat agar kamu punya waktu mencoba lagi jika EdLink sedang ramai atau lambat."
+    },
+    {
+      "category": "ujian",
+      "title": "Saya berhalangan ikut ujian atau melewati tenggat. Apakah bisa ikut susulan?",
+      "description": "Izin langsung kepada **dosen pengampu** secepatnya. Sebutkan mata kuliah, sesi ujian, dan alasanmu. Lampirkan dokumen pendukung jika diminta, lalu tanyakan apakah susulan atau perpanjangan tersedia untuk kelas tersebut."
+    },
+    {
+      "category": "ujian",
+      "title": "Nilai belum lengkap, berubah, atau hilang dari tampilan. Apa langkah pertama?",
+      "description": "Di akhir semester, nilai bisa muncul bertahap karena dosen masih memproses penilaian. Cek periode pengisian nilai dan pastikan semester serta mata kuliahnya benar di SIAKAD. Jika masa input sudah selesai dan nilai masih belum lengkap, hilang, atau berbeda dari rekap kelas, tanyakan langsung kepada dosen pengampu. Sebutkan jika ada tenggat KRS atau pengajuan dokumen yang terdampak."
+    },
+    {
+      "category": "ujian",
+      "title": "Apa bedanya KHS dan transkrip?",
+      "description": "KHS merangkum hasil studi satu semester. Transkrip merangkum rekam hasil studi lintas semester. Cek KHS semester terkait di SIAKAD. Jika memerlukan transkrip resmi untuk keperluan tertentu, ajukan melalui BAA sesuai prosedur yang berlaku. [Buka SIAKAD](https://akademik.unsia.ac.id/)"
+    },
+    {
+      "category": "kp",
+      "title": "Kapan saya bisa mengambil KP dan apa yang perlu disiapkan?",
+      "description": "KP dijadwalkan pada **semester 6**. Untuk mengambilnya, pastikan sudah lulus **minimal 90 SKS** dan cek persyaratan lain pada pedoman KP semester berjalan. Siapkan calon lokasi, gambaran pekerjaan, dan dokumen yang diminta sebelum mengajukan. [Pedoman Kerja Praktik UNSIA](https://id.scribd.com/document/938782412/Pedoman-Kerja-Praktek-PJJ-UNSIA-2025)"
+    },
+    {
+      "category": "kp",
+      "title": "Saya kesulitan mencari tempat KP. Apakah toko atau usaha kecil bisa dijadikan lokasi?",
+      "description": "Bisa diusulkan. Cari toko, UMKM, atau unit usaha yang punya kebutuhan terkait Sistem Informasi. Contohnya, analisis proses pencatatan stok atau rancang sistem pemesanan sederhana. Minta persetujuan pemilik usaha, termasuk izin memakai data yang diperlukan, lalu ajukan rencana proyek ke pembimbing atau koordinator KP sebelum mulai.",
+      "latest": true
+    },
+    {
+      "category": "kp",
+      "title": "Bolehkah memakai tempat kerja sendiri sebagai lokasi KP?",
+      "description": "Ajukan rencana itu lebih dulu kepada koordinator atau pembimbing KP. Jelaskan peranmu, kegiatan yang akan dinilai, keterkaitannya dengan Sistem Informasi, dan izin menggunakan data atau dokumen perusahaan. Penetapan lokasi mengikuti persetujuan prodi."
+    },
+    {
+      "category": "kp",
+      "title": "Di mana melihat pembagian pembimbing KP?",
+      "description": "Cek kelas KP di EdLink dan pengumuman resmi prodi. Jika kamu sudah mengambil KP tetapi namamu belum tercantum, tanyakan ke koordinator KP. Setelah pembimbing ditetapkan, sepakati jadwal konsultasi dan cara mencatat progres."
+    },
+    {
+      "category": "kp",
+      "title": "Bagaimana mengajukan seminar KP?",
+      "description": "Buka pedoman KP semester berjalan dan tanyakan ke pembimbing apakah laporanmu siap diajukan. Periksa daftar berkas, persetujuan pembimbing, format pengajuan, dan jadwal prodi. Jika kamu ingin hadir sebagai peserta seminar mahasiswa lain, ikuti pengumuman dan petunjuk presensi untuk acara tersebut."
+    },
+    {
+      "category": "kp",
+      "title": "Setelah seminar KP, apa yang perlu diselesaikan?",
+      "description": "Catat masukan dosen, selesaikan revisi bersama pembimbing, lalu serahkan versi final sesuai arahan prodi. Simpan salinan laporan yang disetujui dan bukti penyerahan. Cek hasil akhirnya di SIAKAD setelah nilai dipublikasikan."
+    },
+    {
+      "category": "ta",
+      "title": "Kapan saya bisa mengambil TA?",
+      "description": "Pastikan total SKS yang sudah ditempuh ditambah SKS yang sedang diambil mencapai **minimal 144 SKS** dan seluruh mata kuliah wajib sudah tercakup. Cocokkan perhitungannya dengan dosen PA atau prodi agar kelayakan KRS TA mengikuti ketentuan untuk angkatan dan semester berjalan.",
+      "latest": true
+    },
+    {
+      "category": "ta",
+      "title": "Di mana melihat pedoman dan daftar pembimbing TA?",
+      "description": "Buka kelas **Tugas Akhir** di EdLink, termasuk bagian materi sesi dan pengumuman. Periksa juga kanal resmi TA yang diumumkan prodi. Jika TA sudah masuk KRS dan namamu belum tercantum dalam pembagian, hubungi prodi untuk mengecek statusmu."
+    },
+    {
+      "category": "ta",
+      "title": "Apa yang perlu disiapkan untuk pengajuan judul atau bimbingan pertama?",
+      "description": "Siapkan masalah yang ingin diteliti, tujuan, calon sumber data, beberapa referensi awal, dan metode yang bisa kamu jalankan. Gunakan format proposal dan jalur pengajuan dari prodi. Bawa pertanyaan yang ingin dibahas dengan pembimbing agar sesi pertama bisa langsung fokus pada topik."
+    },
+    {
+      "category": "ta",
+      "title": "Bolehkah topik Kerja Praktik dilanjutkan jadi TA?",
+      "description": "Boleh. KP bisa jadi titik awal yang baik karena kamu sudah mengenal masalah dan konteksnya. Bahas dengan pembimbing apa yang bisa dikembangkan atau diuji lebih lanjut, dan pastikan kamu punya izin menggunakan data untuk TA. [Pedoman Penulisan Tugas Akhir UNSIA](https://fliphtml5.com/zaajb/jvgm/Pedoman_Penulisan_Tugas_Akhir_%28Validasi%29/)"
+    },
+    {
+      "category": "ta",
+      "title": "Bagaimana cara mencatat bimbingan dan mengirim revisi TA?",
+      "description": "Sepakati kanal bimbingan dan format pencatatan dengan pembimbing. Simpan tanggal, versi dokumen, masukan, dan perubahan yang sudah dikerjakan. Gunakan tempat unggah yang ditetapkan prodi atau pembimbing, terutama untuk revisi dan persetujuan berkas."
+    },
+    {
+      "category": "ta",
+      "title": "Di mana mengecek syarat dan jadwal sidang TA?",
+      "description": "Cek kelas TA di EdLink dan pengumuman resmi prodi untuk jadwal, syarat berkas, cara pendaftaran, dan petunjuk presentasi. Konfirmasi kelayakan kepada pembimbing dan cek status setelah berkas diajukan. Jika pengumumannya berbeda, gunakan pembaruan terakhir dari prodi."
+    },
+    {
+      "category": "ta",
+      "title": "Apa yang dilakukan setelah sidang TA?",
+      "description": "Selesaikan revisi sesuai catatan penguji, minta persetujuan akhir sesuai prosedur, lalu cek petunjuk penyerahan naskah. Untuk cek kemiripan, unggah naskah, atau administrasi perpustakaan, gunakan panduan Cyber Library yang berlaku. [Cyber Library UNSIA](https://sites.google.com/view/cyberlibraryunsia/profil)"
+    },
+    {
+      "category": "administrasi",
+      "title": "Di mana mengecek kalender akademik paling baru?",
+      "description": "Gunakan kalender akademik revisi terakhir yang diumumkan UNSIA atau prodi. Tandai masa KRS dan perbaikan, awal kuliah, ujian, serta pengisian nilai. Cek pengumuman prodi untuk perubahan semester berjalan dan EdLink untuk tenggat tiap kelas."
+    },
+    {
+      "category": "administrasi",
+      "title": "Apa itu semester antara dan bagaimana cara mengikutinya?",
+      "description": "Semester antara adalah periode perkuliahan di luar semester reguler. Cek pengumuman resmi mengenai mata kuliah yang dibuka, syarat peserta, biaya, dan urutan pengisian KRS serta pembayaran. Kalau tagihan atau kelas belum tampil, cek status pengajuan dengan akademik sebelum melakukan langkah berikutnya.\n\n**Jika kamu penerima atau berencana mendaftar beasiswa, tunda mengambil semester antara sampai kamu memastikan aturannya dengan pengelola beasiswa.** Pada ketentuan beasiswa mahasiswa aktif UNSIA yang pernah diterbitkan, semester antara untuk mengulang mata kuliah atau memperbaiki nilai termasuk pembatas kelayakan. [Nota dinas Beasiswa Mahasiswa Aktif Ganjil 2025/2026](https://www.scribd.com/document/959406800/01-WR-ND-Beasiswa-Untuk-Mahasiswa-Aktif-Semester-Ganjil-TA-2025-2026)",
+      "latest": true
+    },
+    {
+      "category": "administrasi",
+      "title": "Saya sudah bayar, tetapi tagihan atau akses belum berubah. Ke mana saya harus melapor?",
+      "description": "Cek status tagihan di SIAKAD dan simpan bukti pembayaran. Minta bagian keuangan memeriksa pencatatannya. Jika pembayaran sudah terkonfirmasi tetapi SIAKAD atau EdLink masih tidak dapat diakses, sampaikan bukti konfirmasi itu ke IT Helpdesk. Sebutkan jika ada tenggat KRS atau ujian yang dekat."
+    },
+    {
+      "category": "administrasi",
+      "title": "Bagaimana cara mengajukan cuti atau aktif kembali?",
+      "description": "Bahas dampaknya pada rencana studi dengan dosen PA. Cek periode pengajuan di kalender akademik dan gunakan prosedur dari BAA. Simpan bukti persetujuan, lalu cek kembali status di SIAKAD sebelum melakukan KRS atau daftar ulang."
+    },
+    {
+      "category": "administrasi",
+      "title": "Bagaimana meminta surat keterangan mahasiswa aktif?",
+      "description": "Ajukan melalui layanan administrasi resmi UNSIA. Siapkan identitas mahasiswa, semester, jenis surat, tujuan penggunaan, dan berkas pendukung yang diminta. Simpan bukti pengajuan untuk mengecek status."
+    },
+    {
+      "category": "administrasi",
+      "title": "Data saya belum muncul atau berbeda di PDDikti. Apa yang perlu saya lakukan?",
+      "description": "Gunakan pencarian spesifik mahasiswa dengan NIM, perguruan tinggi, dan prodi. Cocokkan hasilnya dengan data di SIAKAD. Data baru atau perbaikan bisa memerlukan waktu karena mengikuti periode pelaporan dan pembaruan PDDikti. Jika datanya belum muncul atau berbeda, hubungi BAA atau admin PDDikti UNSIA untuk mengecek statusnya dan menanyakan kapan perlu cek ulang. [Pencarian spesifik mahasiswa PDDikti](https://pddikti.kemdiktisaintek.go.id/pencarian-spesifik-mahasiswa)"
+    },
+    {
+      "category": "administrasi",
+      "title": "Apa bedanya sidang TA, yudisium, dan wisuda?",
+      "description": "**Sidang TA** adalah ujian Tugas Akhir. **Yudisium** adalah tahap penetapan kelulusan. **Wisuda** adalah upacara kelulusan. Cek jadwal dan kelengkapan administrasi masing-masing tahap di pengumuman resmi prodi atau universitas. Untuk Surat Keterangan Lulus (SKL), cek prosedur penerbitannya ke BAA."
+    },
+    {
+      "category": "administrasi",
+      "title": "Apakah sertifikat kegiatan bisa digunakan untuk SKPI?",
+      "description": "Cek keterangan dari penyelenggara dan ketentuan SKPI yang berlaku. Pada beberapa seminar KP, prodi menyebut sertifikat peserta dapat mendukung SKPI. Simpan sertifikat dan bukti kegiatan, lalu ikuti prosedur pencatatan yang diumumkan kampus."
+    },
+    {
+      "category": "administrasi",
+      "title": "Di mana melihat pengumuman beasiswa untuk mahasiswa aktif?",
+      "description": "Cek pengumuman resmi UNSIA, kemahasiswaan, dan prodi. Pastikan skema, persyaratan, versi formulir, tanda tangan yang dibutuhkan, dan tenggat berasal dari pengumuman yang sama. Gunakan kanal pengajuan yang dicantumkan dan simpan bukti unggah."
+    },
+    {
+      "category": "administrasi",
+      "title": "Kapan perlu menghubungi dosen, prodi, IT Helpdesk, atau HIMSISFO?",
+      "description": "Hubungi **dosen pengampu** untuk materi, presensi, tugas, dan nilai kelas. Hubungi **dosen PA atau prodi** untuk rencana studi, pilihan mata kuliah, KP, dan TA. Gunakan **IT Helpdesk** untuk gangguan akun atau sistem, **Keuangan** untuk tagihan, dan **BAA** untuk dokumen serta data akademik. Jika masih bingung harus mulai dari mana, gunakan kanal pendampingan HIMSISFO. [Minta pendampingan HIMSISFO](https://himsisfo-unsia.github.io/aspirasi/?mode=pendampingan)"
+    }
+  ]
+}

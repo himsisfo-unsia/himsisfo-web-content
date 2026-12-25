@@ -47,7 +47,7 @@ content:
           - { name: description, label: Keterangan, type: text }
           - { name: url, label: Tautan, type: string }
   - name: faq
-    label: faq
+    label: FAQ Akademik
     type: file
     path: data/faq.json
     fields:
@@ -56,9 +56,10 @@ content:
         type: object
         list: true
         fields:
-          - { name: title, label: Judul, type: string }
-          - { name: description, label: Keterangan, type: text }
-          - { name: url, label: Tautan, type: string }
+          - { name: category, label: Kode topik, type: string, required: true }
+          - { name: title, label: Pertanyaan, type: string, required: true }
+          - { name: description, label: Jawaban, type: text, required: true }
+          - { name: latest, label: Tampilkan di FAQ terbaru, type: boolean }
   - name: services
     label: services
     type: file
